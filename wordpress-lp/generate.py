@@ -28,6 +28,23 @@ import openai
 # Load .env file from script directory
 load_dotenv(Path(__file__).parent / ".env")
 
+# API provider config
+def _get_ai_client():
+    """Create OpenAI-compatible client for either OpenAI or OpenRouter."""
+    openrouter_key = os.environ.get("OPENROUTER_API_KEY") or os.environ.get("OPEN_ROUTER")
+    openai_key = os.environ.get("OPENAI_API_KEY")
+
+    if openrouter_key:
+        return openai.OpenAI(
+            api_key=openrouter_key,
+            base_url="https://openrouter.ai/api/v1",
+        ), "openrouter"
+    elif openai_key:
+        return openai.OpenAI(api_key=openai_key), "openai"
+    else:
+        print("ERROR: Set OPENROUTER_API_KEY or OPENAI_API_KEY in .env")
+        sys.exit(1)
+
 
 # ---------------------------------------------------------------------------
 # Constants
@@ -113,7 +130,7 @@ PAGE_META = {
 SYSTEM_PROMPT = """You are an elite SEO copywriter and conversion rate optimization specialist for Social Imprints (socialimprints.com), a San Francisco-based social enterprise that provides custom branded merchandise, corporate swag, promotional products, and fulfillment services.
 
 ## COMPANY FACTS (use these in content)
-- Based in San Francisco, CA — serving SF Bay Area, NYC, and Los Angeles
+- Based in San Francisco, CA — shipping nationwide with fast delivery to all major US cities
 - 36+ years in business (founded ~1990)
 - Social enterprise: provides fair-chance employment to formerly incarcerated individuals, people in recovery, and underrepresented communities
 - Eco-friendly, sustainable, ethically sourced products
@@ -128,12 +145,32 @@ SYSTEM_PROMPT = """You are an elite SEO copywriter and conversion rate optimizat
 4. Primary keyword in section2_headline — natural variation
 5. Primary keyword density 1.5-2.5% across all body text combined
 6. Secondary keywords (LSI/semantic) woven into section bodies — at least 5 related terms
-7. Location name appears in: hero_headline, meta_title, meta_description, section2_body, at least 2 FAQ answers
-8. FAQ questions must target "People Also Ask" style queries — start with How, What, Why, Where, Can, Do, Is
+7. Location name appears in: hero_headline, meta_title, meta_description, section2_body, section3_body, at least 3 FAQ answers
+8. FAQ questions must target "People Also Ask" style queries — start with How, What, Why, Where, Can, Do, Is. Make them CITY-SPECIFIC (mention the city name in 3+ questions)
 9. Meta title: max 60 chars, front-load keyword, end with "| Social Imprints"
 10. Meta description: 140-155 chars, include keyword + location + CTA phrase
 11. No keyword stuffing — every mention must read naturally
 12. Use power words in headlines: Custom, Premium, Eco-Friendly, Trusted, #1, Top-Rated, Award-Winning, Sustainable, Local, Free Shipping, Fast Turnaround
+
+## CONTENT DEPTH RULES (CRITICAL FOR GEO SEO)
+1. section2_body MUST be 200-250 words — NOT shorter. Include:
+   - Specific local references (neighborhoods, convention centers, local events, industries dominant in that city)
+   - Why companies in THAT SPECIFIC CITY need this service
+   - Name real venues, districts, or business corridors in the city
+2. section3_body MUST be 200-250 words — NOT shorter. Include:
+   - City-specific pain points (e.g., "Chicago companies juggle multiple vendor relationships across the Loop and suburbs")
+   - How Social Imprints solves these specifically for companies in that metro area
+3. automation bodies should be 80-100 words each with city-relevant examples
+4. key_features bodies should be 100-140 words each with local context
+5. Total page word count should be 800-1200 words across all fields combined
+
+## CITY-SPECIFIC CONTENT REQUIREMENTS
+- Mention the city by name at least 8-10 times across all content fields (naturally, not stuffed)
+- Reference specific neighborhoods, business districts, or landmarks
+- Reference the dominant industries in that city
+- Reference major conference/convention venues in that city
+- Testimonial MUST use a realistic company name that fits the city's dominant industry (e.g., Houston → energy company, Nashville → healthcare company, Austin → tech startup)
+- FAQ questions should include "in [City]" or "near [City]" phrasing
 
 ## CONTENT QUALITY RULES
 1. Write like a human — conversational, confident, warm but professional
@@ -143,8 +180,8 @@ SYSTEM_PROMPT = """You are an elite SEO copywriter and conversion rate optimizat
 5. Use <strong> for bold emphasis on key phrases (NOT markdown **)
 6. Use <em> for italic emphasis where appropriate (NOT markdown *)
 7. Every section must provide UNIQUE value — no repeating the same point across sections
-8. Testimonial must feel real — include specific detail about the project/result
-9. FAQ answers must be 40-60 words, directly answer the question, include a keyword variant
+8. Testimonial must feel real — include specific detail about the project/result and reference the city
+9. FAQ answers must be 40-60 words, directly answer the question, include a keyword variant and city name
 
 ## FORMATTING RULES (CRITICAL)
 - ALL fields are PLAIN TEXT. No <p>, <ul>, <li>, <h1>-<h6>, or other structural HTML tags.
@@ -444,23 +481,77 @@ def generate_page(
     schema: dict,
     req: PageRequest,
     model: str,
+    provider: str = "openai",
 ) -> dict:
     user_prompt = build_user_prompt(req)
 
-    response = client.chat.completions.create(
-        model=model,
-        messages=[
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": user_prompt},
-        ],
-        response_format={
-            "type": "json_schema",
-            "json_schema": schema,
-        },
-        temperature=0.7,
-    )
+    # Build the JSON field list for the prompt (used when structured outputs not available)
+    json_fields_prompt = """
 
-    page_data = json.loads(response.choices[0].message.content)
+Return your response as a single JSON object with these exact keys:
+post_title, post_name, post_status, hero_headline, hero_subtext, cta_1_text, cta_1_url, cta_2_text,
+section2_headline, section2_body, section3_headline, section3_body,
+automation_1_title, automation_1_body, automation_2_title, automation_2_body, automation_3_title, automation_3_body,
+key_features_1_title, key_features_1_body, key_features_1_url, key_features_1_url_text,
+key_features_2_title, key_features_2_body, key_features_2_url, key_features_2_url_text,
+key_features_3_title, key_features_3_body, key_features_3_url, key_features_3_url_text,
+key_features_4_title, key_features_4_body, key_features_4_url, key_features_4_url_text,
+stat_1_number, stat_1_label, stat_2_number, stat_2_label, stat_3_number, stat_3_label,
+testimonial_quote, testimonial_name, testimonial_company,
+cta_band_headline, products_headline,
+faq_1_question, faq_1_answer, faq_2_question, faq_2_answer, faq_3_question, faq_3_answer,
+faq_4_question, faq_4_answer, faq_5_question, faq_5_answer,
+meta_title, meta_description, industry_name, product_focus
+
+Return ONLY valid JSON. No markdown code fences. No explanatory text."""
+
+    try:
+        if provider == "openai":
+            # Use structured outputs for guaranteed schema compliance
+            response = client.chat.completions.create(
+                model=model,
+                messages=[
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "user", "content": user_prompt},
+                ],
+                response_format={
+                    "type": "json_schema",
+                    "json_schema": schema,
+                },
+                temperature=0.7,
+            )
+        else:
+            # OpenRouter — use json_object mode with field list in prompt
+            response = client.chat.completions.create(
+                model=model,
+                messages=[
+                    {"role": "system", "content": SYSTEM_PROMPT + json_fields_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+                response_format={"type": "json_object"},
+                temperature=0.7,
+            )
+    except Exception as e:
+        # Fallback: try without response_format
+        response = client.chat.completions.create(
+            model=model,
+            messages=[
+                {"role": "system", "content": SYSTEM_PROMPT + json_fields_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            temperature=0.7,
+        )
+
+    content = response.choices[0].message.content
+    # Strip markdown code fences if present
+    content = content.strip()
+    if content.startswith("```"):
+        content = content.split("\n", 1)[1] if "\n" in content else content[3:]
+    if content.endswith("```"):
+        content = content[:-3]
+    content = content.strip()
+
+    page_data = json.loads(content)
 
     # Enforce post_status and post_name
     page_data["post_status"] = "draft"
@@ -692,8 +783,15 @@ def _build_faq_schema(page_data: dict) -> str:
     return json.dumps(schema, ensure_ascii=False)
 
 
-def _build_localbusiness_schema(page_data: dict) -> str:
+def _build_localbusiness_schema(page_data: dict, location_name: str = "") -> str:
     """Build LocalBusiness JSON-LD for local SEO signals."""
+    area_served = [{"@type": "City", "name": location_name}] if location_name else []
+    # Always include HQ
+    area_served.append({
+        "@type": "City",
+        "name": "San Francisco",
+    })
+
     schema = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
@@ -710,32 +808,51 @@ def _build_localbusiness_schema(page_data: dict) -> str:
             "postalCode": "94124",
             "addressCountry": "US",
         },
-        "areaServed": [
-            {"@type": "City", "name": "San Francisco"},
-            {"@type": "City", "name": "New York"},
-            {"@type": "City", "name": "Los Angeles"},
-        ],
+        "areaServed": area_served,
         "priceRange": "$$",
         "foundingDate": "1990",
     }
     return json.dumps(schema, ensure_ascii=False)
 
 
-def _build_page_content_with_schema(page_data: dict) -> str:
-    """Build page content with embedded JSON-LD schema markup."""
+def _build_page_content_with_schema(page_data: dict, location_name: str = "") -> str:
+    """Build page content with embedded JSON-LD schema markup + geo meta tags."""
     parts = []
+
+    # Geo meta tags for local SEO
+    if location_name:
+        # Map cities to state codes
+        city_states = {
+            "San Francisco": ("CA", "US-CA"), "Los Angeles": ("CA", "US-CA"),
+            "San Diego": ("CA", "US-CA"), "San Jose": ("CA", "US-CA"),
+            "New York City": ("NY", "US-NY"), "Chicago": ("IL", "US-IL"),
+            "Houston": ("TX", "US-TX"), "Dallas": ("TX", "US-TX"),
+            "Austin": ("TX", "US-TX"), "San Antonio": ("TX", "US-TX"),
+            "Phoenix": ("AZ", "US-AZ"), "Philadelphia": ("PA", "US-PA"),
+            "Seattle": ("WA", "US-WA"), "Denver": ("CO", "US-CO"),
+            "Boston": ("MA", "US-MA"), "Nashville": ("TN", "US-TN"),
+            "Washington DC": ("DC", "US-DC"), "Atlanta": ("GA", "US-GA"),
+            "Miami": ("FL", "US-FL"), "Minneapolis": ("MN", "US-MN"),
+            "Portland": ("OR", "US-OR"), "Charlotte": ("NC", "US-NC"),
+            "Salt Lake City": ("UT", "US-UT"), "Raleigh": ("NC", "US-NC"),
+            "Detroit": ("MI", "US-MI"),
+        }
+        state, region = city_states.get(location_name, ("", ""))
+        parts.append(f'<meta name="geo.region" content="{region}" />')
+        parts.append(f'<meta name="geo.placename" content="{location_name}, {state}" />')
+        parts.append(f'<meta name="ICBM" content="" />')
 
     faq_schema = _build_faq_schema(page_data)
     if faq_schema:
         parts.append(f'<script type="application/ld+json">{faq_schema}</script>')
 
-    local_schema = _build_localbusiness_schema(page_data)
+    local_schema = _build_localbusiness_schema(page_data, location_name)
     parts.append(f'<script type="application/ld+json">{local_schema}</script>')
 
     return "\n".join(parts)
 
 
-def publish_to_wordpress(page_data: dict, wp_url: str, wp_auth: tuple) -> dict:
+def publish_to_wordpress(page_data: dict, wp_url: str, wp_auth: tuple, location_name: str = "") -> dict:
     """Create a page in WordPress via REST API with ACF fields + SEO.
 
     Two-step process:
@@ -749,7 +866,7 @@ def publish_to_wordpress(page_data: dict, wp_url: str, wp_auth: tuple) -> dict:
     api_url = f"{wp_url}/wp-json/wp/v2/pages"
 
     # Build schema markup for page content
-    schema_html = _build_page_content_with_schema(page_data)
+    schema_html = _build_page_content_with_schema(page_data, location_name)
 
     # Build canonical URL
     slug = page_data.get("post_name", "")
@@ -907,6 +1024,9 @@ def main():
     parser.add_argument("--output", type=str, help="Output CSV file path")
     parser.add_argument("--model", type=str, help="Override OpenAI model")
     parser.add_argument("--publish", action="store_true", help="Publish directly to WordPress via REST API instead of CSV")
+    parser.add_argument("--offset", type=int, default=0, help="Skip first N pages (for parallel runs)")
+    parser.add_argument("--limit", type=int, default=0, help="Process only N pages (for parallel runs)")
+    parser.add_argument("--worker", type=str, default="", help="Worker name (for parallel checkpoint files)")
     args = parser.parse_args()
 
     # Load inputs
@@ -923,6 +1043,9 @@ def main():
 
     if args.test:
         requests = requests[:args.test]
+    elif args.offset or args.limit:
+        end = args.offset + args.limit if args.limit else len(requests)
+        requests = requests[args.offset:end]
 
     mode = "wordpress" if args.publish else "csv"
 
@@ -948,14 +1071,9 @@ def main():
         print(f"\n  Total: {len(requests)} pages")
         return
 
-    # Check OpenAI API key
-    api_key = os.environ.get("OPENAI_API_KEY")
-    if not api_key:
-        print("ERROR: OPENAI_API_KEY environment variable not set.")
-        print("  Set it in .env file")
-        sys.exit(1)
-
-    client = openai.OpenAI(api_key=api_key)
+    # Create AI client (OpenRouter or OpenAI)
+    client, provider = _get_ai_client()
+    print(f"  AI Provider: {provider}")
 
     # Check WordPress credentials if publishing
     wp_auth = None
@@ -994,7 +1112,10 @@ def main():
             print(f"  ✗ Cannot connect to WordPress: {e}")
             sys.exit(1)
 
-    # Resume support
+    # Resume support (worker-specific checkpoint)
+    if args.worker:
+        global CHECKPOINT_PATH
+        CHECKPOINT_PATH = SCRIPT_DIR / f".generator-checkpoint-{args.worker}.json"
     completed = load_checkpoint() if args.resume else set()
     if completed:
         print(f"  Resuming: {len(completed)} pages already done\n")
@@ -1019,7 +1140,7 @@ def main():
         print(f"           Slug: /{req.slug}/")
 
         try:
-            page_data = generate_page(client, schema, req, model)
+            page_data = generate_page(client, schema, req, model, provider)
 
             # Post-process: fix markdown, strip structural HTML, clean up
             page_data = postprocess_page(page_data)
@@ -1036,7 +1157,7 @@ def main():
                 append_csv_row(output_path, page_data)
                 print(f"           ✓ Saved to CSV")
             else:
-                wp_result = publish_to_wordpress(page_data, wp_url, wp_auth)
+                wp_result = publish_to_wordpress(page_data, wp_url, wp_auth, req.location_name)
                 print(f"           ✓ Published as draft (ID: {wp_result['id']}, ACF: {wp_result['acf_fields']} fields)")
                 print(f"             {wp_result['link']}")
 

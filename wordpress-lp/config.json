@@ -3,20 +3,127 @@
     {
       "name": "San Francisco",
       "slug": "san-francisco",
-      "details": "Tech hub, startup culture, Silicon Valley, Bay Area. Moscone Center. Social Imprints' home base — locally headquartered. Events: Dreamforce, TechCrunch Disrupt, Google I/O.",
-      "sub_areas": ["Bay Area", "Silicon Valley", "South Bay", "East Bay"]
+      "details": "Tech hub, startup culture, Silicon Valley, Bay Area. Moscone Center. Social Imprints' home base — locally headquartered. Events: Dreamforce, TechCrunch Disrupt, Google I/O."
     },
     {
       "name": "New York City",
       "slug": "new-york",
-      "details": "Financial district, media, advertising, fashion, publishing. Manhattan, Brooklyn, Midtown, SoHo. Javits Center. Bi-coastal reach from SF headquarters. Events: NRF, Advertising Week.",
-      "sub_areas": ["Manhattan", "Brooklyn", "Midtown"]
+      "details": "Financial district, media, advertising, fashion, publishing. Manhattan, Brooklyn, Midtown, SoHo. Javits Center. Events: NRF, Advertising Week."
     },
     {
       "name": "Los Angeles",
       "slug": "los-angeles",
-      "details": "Entertainment, media, tech, healthcare, aerospace. Downtown LA, West LA, Santa Monica, Hollywood. LA Convention Center. Creative, trend-forward market. Events: E3, VidCon.",
-      "sub_areas": ["Santa Monica", "Hollywood", "Downtown LA"]
+      "details": "Entertainment, media, tech, healthcare, aerospace. Downtown LA, West LA, Santa Monica, Hollywood. LA Convention Center. Events: E3, VidCon."
+    },
+    {
+      "name": "Chicago",
+      "slug": "chicago",
+      "details": "Finance, manufacturing, tech, healthcare. McCormick Place (largest convention center in US). Loop, River North, Wicker Park. Events: CES Chicago, NRA Show."
+    },
+    {
+      "name": "Houston",
+      "slug": "houston",
+      "details": "Energy, healthcare, aerospace, tech. George R. Brown Convention Center. Texas Medical Center — largest medical complex in the world. Corporate HQ hub."
+    },
+    {
+      "name": "Phoenix",
+      "slug": "phoenix",
+      "details": "Tech, healthcare, finance, manufacturing. Phoenix Convention Center. Fastest growing metro in US. Scottsdale, Tempe, Mesa. Major corporate relocations."
+    },
+    {
+      "name": "Philadelphia",
+      "slug": "philadelphia",
+      "details": "Healthcare, education, finance, biotech. Pennsylvania Convention Center. University city — UPenn, Drexel, Temple. Strong pharma/biotech sector."
+    },
+    {
+      "name": "San Antonio",
+      "slug": "san-antonio",
+      "details": "Military, healthcare, tourism, cybersecurity. Henry B. Gonzalez Convention Center. Joint Base San Antonio — largest military installation. Growing tech scene."
+    },
+    {
+      "name": "San Diego",
+      "slug": "san-diego",
+      "details": "Biotech, defense, tourism, tech. San Diego Convention Center. Home of Comic-Con. Major biotech/pharma corridor. Naval base city."
+    },
+    {
+      "name": "Dallas",
+      "slug": "dallas",
+      "details": "Finance, tech, telecom, healthcare. Kay Bailey Hutchison Convention Center. DFW metroplex — corporate HQ capital of Texas. AT&T, Texas Instruments, Southwest Airlines."
+    },
+    {
+      "name": "Austin",
+      "slug": "austin",
+      "details": "Tech hub (Silicon Hills), music, film, government. Austin Convention Center. Events: SXSW, Austin City Limits. Tesla, Apple, Google, Meta offices."
+    },
+    {
+      "name": "Seattle",
+      "slug": "seattle",
+      "details": "Tech giant HQs (Amazon, Microsoft), aerospace (Boeing), coffee culture. Washington State Convention Center. Events: PAX West, Emerald City Comic Con."
+    },
+    {
+      "name": "Denver",
+      "slug": "denver",
+      "details": "Tech, aerospace, energy, outdoor industry. Colorado Convention Center. Fast-growing startup scene. Outdoor recreation brand hub."
+    },
+    {
+      "name": "Boston",
+      "slug": "boston",
+      "details": "Biotech, education, finance, healthcare. Boston Convention Center. MIT, Harvard corridor. Kendall Square biotech hub. Events: HubSpot INBOUND."
+    },
+    {
+      "name": "Nashville",
+      "slug": "nashville",
+      "details": "Healthcare HQ capital, music, hospitality. Music City Center. HCA Healthcare, Vanderbilt. Fastest growing Southern city for corporate relocations."
+    },
+    {
+      "name": "Washington DC",
+      "slug": "washington-dc",
+      "details": "Government, defense, consulting, nonprofits, associations. Walter E. Washington Convention Center. K Street, Tysons Corner. Federal procurement hub."
+    },
+    {
+      "name": "Atlanta",
+      "slug": "atlanta",
+      "details": "Media (CNN, Turner), logistics (Delta, UPS), fintech, film industry. Georgia World Congress Center. Events: MomoCon, Connect. Major convention city."
+    },
+    {
+      "name": "Miami",
+      "slug": "miami",
+      "details": "Finance, real estate, international trade, tech (Magic City tech scene). Miami Beach Convention Center. Latin America gateway. Events: eMerge Americas, Art Basel."
+    },
+    {
+      "name": "Minneapolis",
+      "slug": "minneapolis",
+      "details": "Healthcare (UnitedHealth, Medtronic), retail (Target, Best Buy), finance. Minneapolis Convention Center. Fortune 500 density. Strong corporate culture."
+    },
+    {
+      "name": "Portland",
+      "slug": "portland",
+      "details": "Sustainability-focused, outdoor industry (Nike, Columbia, Adidas), tech, creative. Oregon Convention Center. Green business leader. B-Corp friendly market."
+    },
+    {
+      "name": "Charlotte",
+      "slug": "charlotte",
+      "details": "Banking capital (Bank of America, Wells Fargo), energy, fintech. Charlotte Convention Center. Second largest banking center in US after NYC."
+    },
+    {
+      "name": "San Jose",
+      "slug": "san-jose",
+      "details": "Heart of Silicon Valley. Tech HQs (Cisco, Adobe, PayPal, eBay). San Jose Convention Center. Largest city in Bay Area. Events: Adobe MAX."
+    },
+    {
+      "name": "Salt Lake City",
+      "slug": "salt-lake-city",
+      "details": "Tech (Silicon Slopes), outdoor industry, healthcare. Salt Palace Convention Center. Fastest growing tech hub in Mountain West. Events: Silicon Slopes Summit."
+    },
+    {
+      "name": "Raleigh",
+      "slug": "raleigh",
+      "details": "Research Triangle — biotech, pharma, tech, education. Raleigh Convention Center. Duke, UNC, NC State corridor. Growing SaaS and life sciences hub."
+    },
+    {
+      "name": "Detroit",
+      "slug": "detroit",
+      "details": "Automotive, manufacturing, tech revival, mobility. Huntington Place (Cobo Center). Motor City renaissance. Events: North American International Auto Show."
     }
   ],
   "industries": [
@@ -87,7 +194,7 @@
       "enabled": false
     },
     "B_keyword_x_location": {
-      "description": "Top keywords × 3 cities (SF, NYC, LA)",
+      "description": "Top keywords × all cities",
       "enabled": true,
       "max_keywords": 50
     },
@@ -96,7 +203,7 @@
       "enabled": false
     },
     "D_keyword_x_location_x_industry": {
-      "description": "Top 10 keywords × 3 cities × top 5 industries",
+      "description": "Top 10 keywords × all cities × top 5 industries",
       "enabled": false
     },
     "E_niche_longtail": {
@@ -104,8 +211,8 @@
       "enabled": false
     }
   },
-  "openai_model": "gpt-4.1",
+  "openai_model": "google/gemini-2.5-flash",
   "output_file": "wp-import-output.csv",
   "batch_size": 5,
-  "delay_between_batches_seconds": 2
+  "delay_between_batches_seconds": 3
 }
