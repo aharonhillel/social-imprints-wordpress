@@ -1,0 +1,308 @@
+{
+  "name": "landing_page",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "required": [
+      "post_title",
+      "post_name",
+      "post_status",
+      "hero_headline",
+      "hero_subtext",
+      "cta_1_text",
+      "cta_1_url",
+      "cta_2_text",
+      "section2_headline",
+      "section2_body",
+      "section3_headline",
+      "section3_body",
+      "automation_1_title",
+      "automation_1_body",
+      "automation_2_title",
+      "automation_2_body",
+      "automation_3_title",
+      "automation_3_body",
+      "key_features_1_title",
+      "key_features_1_body",
+      "key_features_1_url",
+      "key_features_1_url_text",
+      "key_features_2_title",
+      "key_features_2_body",
+      "key_features_2_url",
+      "key_features_2_url_text",
+      "key_features_3_title",
+      "key_features_3_body",
+      "key_features_3_url",
+      "key_features_3_url_text",
+      "key_features_4_title",
+      "key_features_4_body",
+      "key_features_4_url",
+      "key_features_4_url_text",
+      "stat_1_number",
+      "stat_1_label",
+      "stat_2_number",
+      "stat_2_label",
+      "stat_3_number",
+      "stat_3_label",
+      "testimonial_quote",
+      "testimonial_name",
+      "testimonial_company",
+      "cta_band_headline",
+      "products_headline",
+      "faq_1_question",
+      "faq_1_answer",
+      "faq_2_question",
+      "faq_2_answer",
+      "faq_3_question",
+      "faq_3_answer",
+      "faq_4_question",
+      "faq_4_answer",
+      "faq_5_question",
+      "faq_5_answer",
+      "meta_title",
+      "meta_description",
+      "industry_name",
+      "product_focus"
+    ],
+    "properties": {
+      "post_title": {
+        "type": "string",
+        "description": "Page title. Same as hero_headline. Plain text."
+      },
+      "post_name": {
+        "type": "string",
+        "description": "URL slug. Lowercase, hyphens, no spaces, no trailing slash. e.g. custom-corporate-swag-san-francisco"
+      },
+      "post_status": {
+        "type": "string",
+        "enum": ["draft", "publish"],
+        "description": "Always 'draft' for review before publishing."
+      },
+      "hero_headline": {
+        "type": "string",
+        "description": "H1 headline. Plain text. Max 70 chars. MUST contain the primary keyword. e.g. 'Custom Corporate Swag in San Francisco'"
+      },
+      "hero_subtext": {
+        "type": "string",
+        "description": "2-3 sentence subtext below H1. Plain text. Max 200 chars. Include a secondary keyword."
+      },
+      "cta_1_text": {
+        "type": "string",
+        "description": "Primary CTA button label. Plain text. e.g. 'Shop Corporate Swag'"
+      },
+      "cta_1_url": {
+        "type": "string",
+        "description": "Primary CTA destination URL on socialimprints.com. e.g. https://socialimprints.com/corporate-swag/"
+      },
+      "cta_2_text": {
+        "type": "string",
+        "description": "Secondary CTA button label. Plain text. e.g. 'Request a Sample Kit'"
+      },
+      "section2_headline": {
+        "type": "string",
+        "description": "H2 headline for key features section. Plain text. Max 80 chars. Include a keyword variation."
+      },
+      "section2_body": {
+        "type": "string",
+        "description": "150-200 words. Plain text with <strong> for bold emphasis only. Use newlines between paragraphs. Include location name. Lead with pain points, then solution."
+      },
+      "section3_headline": {
+        "type": "string",
+        "description": "H2 headline for automation section. Plain text. Max 80 chars. Benefit-driven."
+      },
+      "section3_body": {
+        "type": "string",
+        "description": "150-200 words. Plain text with <strong> for bold emphasis on pain points. Use newlines between paragraphs. Pivot from problem to solution."
+      },
+      "automation_1_title": {
+        "type": "string",
+        "description": "Workflow step 1 title. Plain text. e.g. 'Design & Source'"
+      },
+      "automation_1_body": {
+        "type": "string",
+        "description": "60-80 words. Plain text. Intro sentence then bullet list using dashes (- item). Covers planning/design phase."
+      },
+      "automation_2_title": {
+        "type": "string",
+        "description": "Workflow step 2 title. Plain text. e.g. 'Store & Fulfill'"
+      },
+      "automation_2_body": {
+        "type": "string",
+        "description": "60-80 words. Plain text. Intro sentence then bullet list using dashes (- item). Covers fulfillment/shipping phase."
+      },
+      "automation_3_title": {
+        "type": "string",
+        "description": "Workflow step 3 title. Plain text. e.g. 'Track & Restock'"
+      },
+      "automation_3_body": {
+        "type": "string",
+        "description": "60-80 words. Plain text. Intro sentence then bullet list using dashes (- item). Covers tracking/restocking phase."
+      },
+      "key_features_1_title": {
+        "type": "string",
+        "description": "Feature card 1 title. Plain text. Industry/use-case specific. e.g. 'Trade Shows & Conference Swag'"
+      },
+      "key_features_1_body": {
+        "type": "string",
+        "description": "80-120 words. Plain text with <strong> for emphasis. Intro paragraph then bullet list using dashes (- item)."
+      },
+      "key_features_1_url": {
+        "type": "string",
+        "description": "Link URL for feature card 1. Full URL to relevant socialimprints.com page."
+      },
+      "key_features_1_url_text": {
+        "type": "string",
+        "description": "Link text for feature card 1. Plain text. e.g. 'Explore Event Swag'"
+      },
+      "key_features_2_title": {
+        "type": "string",
+        "description": "Feature card 2 title. Plain text. Should highlight social mission. e.g. 'Purposeful Swag & Social Impact'"
+      },
+      "key_features_2_body": {
+        "type": "string",
+        "description": "80-120 words. Plain text with <strong> for emphasis. MUST highlight Social Imprints' social mission: fair-chance employment, sustainability, eco-friendly. Use dashes (- item) for bullets."
+      },
+      "key_features_2_url": {
+        "type": "string",
+        "description": "Link URL for feature card 2. e.g. https://socialimprints.com/social-responsibility/"
+      },
+      "key_features_2_url_text": {
+        "type": "string",
+        "description": "Link text for feature card 2. e.g. 'Our Social Mission'"
+      },
+      "key_features_3_title": {
+        "type": "string",
+        "description": "Feature card 3 title. Plain text. e.g. 'Live Screen Printing & Activations'"
+      },
+      "key_features_3_body": {
+        "type": "string",
+        "description": "80-120 words. Plain text with <strong> for emphasis. Use dashes (- item) for bullets."
+      },
+      "key_features_3_url": {
+        "type": "string",
+        "description": "Link URL for feature card 3."
+      },
+      "key_features_3_url_text": {
+        "type": "string",
+        "description": "Link text for feature card 3. e.g. 'Book Live Printing'"
+      },
+      "key_features_4_title": {
+        "type": "string",
+        "description": "Feature card 4 title. Plain text. e.g. 'Employee Onboarding & Welcome Kits'"
+      },
+      "key_features_4_body": {
+        "type": "string",
+        "description": "80-120 words. Plain text with <strong> for emphasis. Use dashes (- item) for bullets."
+      },
+      "key_features_4_url": {
+        "type": "string",
+        "description": "Link URL for feature card 4."
+      },
+      "key_features_4_url_text": {
+        "type": "string",
+        "description": "Link text for feature card 4. e.g. 'Explore Welcome Kits'"
+      },
+      "stat_1_number": {
+        "type": "string",
+        "description": "Stat 1 number. Plain text. e.g. '10,000+'"
+      },
+      "stat_1_label": {
+        "type": "string",
+        "description": "Stat 1 label. Plain text. e.g. 'Orders Fulfilled'"
+      },
+      "stat_2_number": {
+        "type": "string",
+        "description": "Stat 2 number. Plain text. e.g. '500+'"
+      },
+      "stat_2_label": {
+        "type": "string",
+        "description": "Stat 2 label. Plain text. e.g. 'Happy Clients'"
+      },
+      "stat_3_number": {
+        "type": "string",
+        "description": "Stat 3 number. Plain text. e.g. '36'"
+      },
+      "stat_3_label": {
+        "type": "string",
+        "description": "Stat 3 label. Plain text. e.g. 'Years in Business'"
+      },
+      "testimonial_quote": {
+        "type": "string",
+        "description": "Customer testimonial. Plain text. Industry/location matched. Include specific project detail."
+      },
+      "testimonial_name": {
+        "type": "string",
+        "description": "Customer name. Plain text. e.g. 'Rachel Chen'"
+      },
+      "testimonial_company": {
+        "type": "string",
+        "description": "Customer company. Plain text. Real-sounding company in the target industry/location. e.g. 'Series B SaaS Startup, San Francisco'"
+      },
+      "cta_band_headline": {
+        "type": "string",
+        "description": "Mid-page CTA headline. Plain text. Max 80 chars. e.g. 'Get Premium Corporate Swag for Your San Francisco Team'"
+      },
+      "products_headline": {
+        "type": "string",
+        "description": "Products section headline. Plain text. e.g. 'Most Popular Corporate Swag in San Francisco'"
+      },
+      "faq_1_question": {
+        "type": "string",
+        "description": "FAQ 1 question. Plain text, Title Case. Target People Also Ask queries. Start with How/What/Why/Where/Can/Do/Is."
+      },
+      "faq_1_answer": {
+        "type": "string",
+        "description": "FAQ 1 answer. Plain text, may use <strong> for emphasis. 40-60 words. Include a keyword variant."
+      },
+      "faq_2_question": {
+        "type": "string",
+        "description": "FAQ 2 question. Plain text, Title Case."
+      },
+      "faq_2_answer": {
+        "type": "string",
+        "description": "FAQ 2 answer. Plain text, may use <strong> for emphasis. 40-60 words."
+      },
+      "faq_3_question": {
+        "type": "string",
+        "description": "FAQ 3 question. Plain text, Title Case."
+      },
+      "faq_3_answer": {
+        "type": "string",
+        "description": "FAQ 3 answer. Plain text, may use <strong> for emphasis. 40-60 words."
+      },
+      "faq_4_question": {
+        "type": "string",
+        "description": "FAQ 4 question. Plain text, Title Case."
+      },
+      "faq_4_answer": {
+        "type": "string",
+        "description": "FAQ 4 answer. Plain text, may use <strong> for emphasis. 40-60 words."
+      },
+      "faq_5_question": {
+        "type": "string",
+        "description": "FAQ 5 question. Plain text, Title Case."
+      },
+      "faq_5_answer": {
+        "type": "string",
+        "description": "FAQ 5 answer. Plain text, may use <strong> for emphasis. 40-60 words."
+      },
+      "meta_title": {
+        "type": "string",
+        "description": "SEO page title. Plain text. Max 60 chars. Front-load keyword. End with '| Social Imprints'."
+      },
+      "meta_description": {
+        "type": "string",
+        "description": "SEO meta description. Plain text. 140-155 chars. Include primary keyword + location + CTA phrase."
+      },
+      "industry_name": {
+        "type": "string",
+        "description": "Industry for internal tracking. Plain text. e.g. 'Healthcare', 'Tech', 'Finance', 'General'"
+      },
+      "product_focus": {
+        "type": "string",
+        "description": "Product category for internal tracking. Plain text. e.g. 'Drinkware', 'Apparel', 'General'"
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "locations": [
+    {
+      "name": "San Francisco",
+      "slug": "san-francisco",
+      "details": "Tech hub, startup culture, Silicon Valley, Bay Area. Moscone Center. Social Imprints' home base — locally headquartered. Events: Dreamforce, TechCrunch Disrupt, Google I/O.",
+      "sub_areas": ["Bay Area", "Silicon Valley", "South Bay", "East Bay"]
+    },
+    {
+      "name": "New York City",
+      "slug": "new-york",
+      "details": "Financial district, media, advertising, fashion, publishing. Manhattan, Brooklyn, Midtown, SoHo. Javits Center. Bi-coastal reach from SF headquarters. Events: NRF, Advertising Week.",
+      "sub_areas": ["Manhattan", "Brooklyn", "Midtown"]
+    },
+    {
+      "name": "Los Angeles",
+      "slug": "los-angeles",
+      "details": "Entertainment, media, tech, healthcare, aerospace. Downtown LA, West LA, Santa Monica, Hollywood. LA Convention Center. Creative, trend-forward market. Events: E3, VidCon.",
+      "sub_areas": ["Santa Monica", "Hollywood", "Downtown LA"]
+    }
+  ],
+  "industries": [
+    {
+      "name": "Tech / SaaS",
+      "slug": "tech",
+      "pain_points": "Remote teams, global offices, recruiting events, developer conferences",
+      "secondary_keywords": ["branded tech swag", "startup merch", "employee swag", "custom tech accessories", "developer conference giveaways"]
+    },
+    {
+      "name": "Healthcare",
+      "slug": "healthcare",
+      "pain_points": "Patient giveaways, nurse appreciation, compliance, medical conferences",
+      "secondary_keywords": ["hospital giveaways", "medical conference swag", "nurse appreciation gifts", "healthcare branded items", "wellness promotional items"]
+    },
+    {
+      "name": "Finance",
+      "slug": "finance",
+      "pain_points": "Client gifts, compliance restrictions, executive-level quality",
+      "secondary_keywords": ["executive gifts", "client appreciation gifts", "finance team gifts", "branded corporate gear", "Wall Street swag"]
+    },
+    {
+      "name": "Education",
+      "slug": "education",
+      "pain_points": "Campus events, alumni gifts, orientation kits, school spirit",
+      "secondary_keywords": ["campus swag", "university merchandise", "alumni gifts", "orientation kits", "school spirit items"]
+    },
+    {
+      "name": "Nonprofits",
+      "slug": "nonprofits",
+      "pain_points": "Budget constraints, mission alignment, donor appreciation, fundraising events",
+      "secondary_keywords": ["nonprofit swag", "donor appreciation gifts", "fundraising giveaways", "mission-aligned merchandise", "volunteer gifts"]
+    },
+    {
+      "name": "Legal",
+      "slug": "legal",
+      "pain_points": "Client gifts, partner gifts, high-end expectations",
+      "secondary_keywords": ["law firm gifts", "legal conference swag", "partner appreciation gifts", "client gifts for attorneys", "premium branded items"]
+    },
+    {
+      "name": "Real Estate",
+      "slug": "real-estate",
+      "pain_points": "Open house giveaways, closing gifts, agent branding",
+      "secondary_keywords": ["real estate closing gifts", "open house giveaways", "agent branded items", "realtor promotional products", "property branding"]
+    },
+    {
+      "name": "Hospitality",
+      "slug": "hospitality",
+      "pain_points": "Guest amenities, staff uniforms, event swag",
+      "secondary_keywords": ["hotel branded merchandise", "restaurant swag", "event staff uniforms", "guest amenities", "hospitality gifts"]
+    },
+    {
+      "name": "Retail / CPG",
+      "slug": "retail",
+      "pain_points": "Product launches, influencer kits, pop-up events",
+      "secondary_keywords": ["influencer kits", "product launch swag", "pop-up event merchandise", "brand activation items", "retail promotional products"]
+    },
+    {
+      "name": "Government",
+      "slug": "government",
+      "pain_points": "Procurement rules, community events, public health campaigns",
+      "secondary_keywords": ["government promotional items", "public sector merchandise", "community event giveaways", "municipal branding", "government conference swag"]
+    }
+  ],
+  "page_groups": {
+    "A_keyword_only": {
+      "description": "One page per keyword cluster (no location/industry modifier)",
+      "enabled": false
+    },
+    "B_keyword_x_location": {
+      "description": "Top keywords × 3 cities (SF, NYC, LA)",
+      "enabled": true,
+      "max_keywords": 50
+    },
+    "C_keyword_x_industry": {
+      "description": "Top keywords × 10 industries",
+      "enabled": false
+    },
+    "D_keyword_x_location_x_industry": {
+      "description": "Top 10 keywords × 3 cities × top 5 industries",
+      "enabled": false
+    },
+    "E_niche_longtail": {
+      "description": "Integration, automation, social impact standalone pages",
+      "enabled": false
+    }
+  },
+  "openai_model": "gpt-4.1",
+  "output_file": "wp-import-output.csv",
+  "batch_size": 5,
+  "delay_between_batches_seconds": 2
+}
