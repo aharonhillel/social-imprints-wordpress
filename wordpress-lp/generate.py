@@ -852,7 +852,7 @@ def _build_page_content_with_schema(page_data: dict, location_name: str = "") ->
     return "\n".join(parts)
 
 
-def publish_to_wordpress(page_data: dict, wp_url: str, wp_auth: tuple, location_name: str = "") -> dict:
+def publish_to_wordpress(page_data: dict, wp_url: str, wp_auth: tuple, location_name: str = "", status: str = "draft") -> dict:
     """Create a page in WordPress via REST API with ACF fields + SEO.
 
     Two-step process:
@@ -876,7 +876,7 @@ def publish_to_wordpress(page_data: dict, wp_url: str, wp_auth: tuple, location_
     create_payload = {
         "title": page_data.get("post_title", ""),
         "slug": page_data.get("post_name", ""),
-        "status": "draft",
+        "status": status,
         "parent": LP_PARENT_PAGE_ID,
         "template": "template-landing-page",
         "content": schema_html,
@@ -1024,15 +1024,24 @@ def main():
     parser.add_argument("--output", type=str, help="Output CSV file path")
     parser.add_argument("--model", type=str, help="Override OpenAI model")
     parser.add_argument("--publish", action="store_true", help="Publish directly to WordPress via REST API instead of CSV")
+    parser.add_argument("--status", type=str, default="draft", choices=["draft", "publish"], help="WordPress post status (default: draft)")
     parser.add_argument("--offset", type=int, default=0, help="Skip first N pages (for parallel runs)")
     parser.add_argument("--limit", type=int, default=0, help="Process only N pages (for parallel runs)")
     parser.add_argument("--worker", type=str, default="", help="Worker name (for parallel checkpoint files)")
+    parser.add_argument("--category", type=str, help="Only generate pages for this keyword category")
     args = parser.parse_args()
 
     # Load inputs
     config = load_config()
     schema = load_schema()
     keywords = load_keywords()
+
+    if args.category:
+        keywords = [kw for kw in keywords if kw["category"].lower() == args.category.lower()]
+        if not keywords:
+            print(f"ERROR: No keywords found for category '{args.category}'")
+            sys.exit(1)
+        print(f"  Category filter: '{args.category}' ({len(keywords)} keywords)")
 
     model = args.model or config.get("openai_model", "gpt-4.1")
     output_path = Path(args.output) if args.output else SCRIPT_DIR / config.get("output_file", "wp-import-output.csv")
@@ -1048,6 +1057,7 @@ def main():
         requests = requests[args.offset:end]
 
     mode = "wordpress" if args.publish else "csv"
+    wp_post_status = args.status
 
     print(f"\n{'='*60}")
     print(f"Social Imprints Landing Page Generator")
@@ -1157,7 +1167,7 @@ def main():
                 append_csv_row(output_path, page_data)
                 print(f"           ✓ Saved to CSV")
             else:
-                wp_result = publish_to_wordpress(page_data, wp_url, wp_auth, req.location_name)
+                wp_result = publish_to_wordpress(page_data, wp_url, wp_auth, req.location_name, wp_post_status)
                 print(f"           ✓ Published as draft (ID: {wp_result['id']}, ACF: {wp_result['acf_fields']} fields)")
                 print(f"             {wp_result['link']}")
 

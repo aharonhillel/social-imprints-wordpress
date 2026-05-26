@@ -195,12 +195,13 @@
     },
     "B_keyword_x_location": {
       "description": "Top keywords × all cities",
-      "enabled": true,
-      "max_keywords": 50
+      "enabled": false,
+      "max_keywords": 100
     },
     "C_keyword_x_industry": {
       "description": "Top keywords × 10 industries",
-      "enabled": false
+      "enabled": true,
+      "max_keywords": 50
     },
     "D_keyword_x_location_x_industry": {
       "description": "Top 10 keywords × all cities × top 5 industries",

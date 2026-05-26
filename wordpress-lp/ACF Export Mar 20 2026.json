@@ -1,1202 +1,1377 @@
 [
-    {
-        "key": "group_si_landing_pages",
-        "title": "Landing Page Fields",
-        "fields": [
-            {
-                "key": "field_si_hero_headline",
-                "label": "Hero Headline",
-                "name": "hero_headline",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "Main H1 headline. Include primary keyword. E.g. 'Custom Water Bottles for Healthcare Teams'",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Custom [Product] for [Industry]",
-                "maxlength": 70,
-                "default_value": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_hero_subtext",
-                "label": "Hero Subtext",
-                "name": "hero_subtext",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "2-3 sentence description. Should naturally include secondary keywords.",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "maxlength": 200,
-                "rows": 3,
-                "default_value": "",
-                "new_lines": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_si_hero_image",
-                "label": "Hero Image",
-                "name": "hero_image",
-                "aria-label": "",
-                "type": "image",
-                "instructions": "Industry-specific hero image. Recommended: 800x600px. Alt text auto-generated from headline.",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "return_format": "array",
-                "preview_size": "medium",
-                "library": "all",
-                "min_width": 0,
-                "min_height": 0,
-                "min_size": 0,
-                "max_width": 0,
-                "max_height": 0,
-                "max_size": 0,
-                "mime_types": ""
-            },
-            {
-                "key": "field_si_cta_1_text",
-                "label": "Primary CTA Button Text",
-                "name": "cta_1_text",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "E.g. 'Shop Healthcare Giveaways'",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Shop [Industry] Giveaways",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_cta_1_url",
-                "label": "Primary CTA URL",
-                "name": "cta_1_url",
-                "aria-label": "",
-                "type": "url",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "https:\/\/socialimprints.com\/shop\/...",
-                "default_value": ""
-            },
-            {
-                "key": "field_si_cta_2_text",
-                "label": "Secondary CTA Button Text",
-                "name": "cta_2_text",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "E.g. 'Request a Sample Kit'",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Request a Sample Kit",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_section2_headline",
-                "label": "Section 2 Headline",
-                "name": "section2_headline",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "H2 for second section. E.g. 'More Than Merch. A Smarter Way to Build Trust.'",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "maxlength": 80,
-                "default_value": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_section2_body",
-                "label": "Section 2 Body",
-                "name": "section2_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "150-200 words. Industry-specific pain points and how Social Imprints solves them.",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "rows": 5,
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_si_section3_headline",
-                "label": "Section 3 Headline",
-                "name": "section3_headline",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "H2 for third section. E.g. 'Turn Every Patient Visit into a Brand Moment'",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "maxlength": 80,
-                "default_value": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_section3_body",
-                "label": "Section 3 Body",
-                "name": "section3_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "150-200 words. Expand on use cases specific to this industry\/product.",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "rows": 5,
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_si_stat_1_number",
-                "label": "Stat 1 — Number",
-                "name": "stat_1_number",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "E.g. '10,000+' or '36 Years'",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "33",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "10,000+",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_stat_1_label",
-                "label": "Stat 1 — Label",
-                "name": "stat_1_label",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "33",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Items Delivered",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_stat_2_number",
-                "label": "Stat 2 — Number",
-                "name": "stat_2_number",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "33",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "500+",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_stat_2_label",
-                "label": "Stat 2 — Label",
-                "name": "stat_2_label",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "33",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Happy Clients",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_stat_3_number",
-                "label": "Stat 3 — Number",
-                "name": "stat_3_number",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "33",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": 36,
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_stat_3_label",
-                "label": "Stat 3 — Label",
-                "name": "stat_3_label",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "33",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Years in Business",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_testimonial_quote",
-                "label": "Testimonial Quote",
-                "name": "testimonial_quote",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "Real customer quote. Industry-matched if possible. Shown in a blockquote for schema markup.",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "rows": 3,
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_si_testimonial_name",
-                "label": "Testimonial — Customer Name",
-                "name": "testimonial_name",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Jane Smith",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_testimonial_company",
-                "label": "Testimonial — Company",
-                "name": "testimonial_company",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "UCSF Medical Center",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_cta_band_headline",
-                "label": "CTA Band Headline",
-                "name": "cta_band_headline",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "Middle-of-page CTA section headline. E.g. 'Get the perfect items for your next healthcare event'",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "maxlength": 80,
-                "default_value": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_products_headline",
-                "label": "Products Section Headline",
-                "name": "products_headline",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "E.g. 'Most Popular Products for Healthcare Teams'",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "placeholder": "Our Most Popular [Industry] Products",
-                "default_value": "",
-                "maxlength": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_faq_1_question",
-                "label": "FAQ 1 — Question",
-                "name": "faq_1_question",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "Target a common search query. E.g. 'What are the best promotional products for healthcare?'",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_faq_1_answer",
-                "label": "FAQ 1 — Answer",
-                "name": "faq_1_answer",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "40-60 word answer. This will be used in FAQ schema markup for Google rich results.",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "rows": 3,
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_si_faq_2_question",
-                "label": "FAQ 2 — Question",
-                "name": "faq_2_question",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_faq_2_answer",
-                "label": "FAQ 2 — Answer",
-                "name": "faq_2_answer",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "rows": 3,
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_si_faq_3_question",
-                "label": "FAQ 3 — Question",
-                "name": "faq_3_question",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7d431332a",
-                "label": "FAQ 4 - Question",
-                "name": "faq_4_question",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 1,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_faq_3_answer",
-                "label": "FAQ 3 — Answer",
-                "name": "faq_3_answer",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "rows": 3,
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_69bc7d551332b",
-                "label": "FAQ 4 — Answer",
-                "name": "faq_4_answer",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 1,
-                "rows": 3,
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_69bc7d621332c",
-                "label": "FAQ 5 — Answer",
-                "name": "faq_5_answer",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 1,
-                "rows": 3,
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_69bc7d721332d",
-                "label": "FAQ 5 — Question",
-                "name": "faq_5_question",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 1,
-                "rows": 3,
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_si_meta_title",
-                "label": "SEO — Meta Title",
-                "name": "meta_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "Page title for Google. 50-60 chars. E.g. 'Custom Healthcare Promotional Products | Social Imprints'",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "maxlength": 60,
-                "default_value": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_meta_description",
-                "label": "SEO — Meta Description",
-                "name": "meta_description",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "Google snippet. 140-155 chars. Include primary keyword + a clear value prop.",
-                "required": 1,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "100",
-                    "class": "",
-                    "id": ""
-                },
-                "maxlength": 155,
-                "rows": 3,
-                "default_value": "",
-                "new_lines": "",
-                "placeholder": ""
-            },
-            {
-                "key": "field_si_industry_name",
-                "label": "Industry Name",
-                "name": "industry_name",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "Used internally for CSV tracking. E.g. 'Healthcare', 'Education', 'Tech'",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_si_product_focus",
-                "label": "Product Focus",
-                "name": "product_focus",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "Primary product category for this page. E.g. 'Drinkware', 'Apparel', 'Tech Accessories'",
-                "required": 0,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "50",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7cf649cd4",
-                "label": "automation_1_title",
-                "name": "automation_1_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7d0849cd5",
-                "label": "automation_2_title",
-                "name": "automation_2_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7d1049cd6",
-                "label": "automation_3_title",
-                "name": "automation_3_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7d1549cd7",
-                "label": "automation_1_body",
-                "name": "automation_1_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "rows": "",
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_69bc7d2049cd8",
-                "label": "automation_2_body",
-                "name": "automation_2_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": false,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": "",
-                "rows": ""
-            },
-            {
-                "key": "field_69bc7d2749cd9",
-                "label": "automation_3_body",
-                "name": "automation_3_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": false,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "new_lines": "",
-                "maxlength": "",
-                "placeholder": "",
-                "rows": ""
-            },
-            {
-                "key": "field_69bc7d8350bf8",
-                "label": "key_features_1_title",
-                "name": "key_features_1_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7d8c50bf9",
-                "label": "key_features_2_title",
-                "name": "key_features_2_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7d9850bfa",
-                "label": "key_features_3_title",
-                "name": "key_features_3_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7da550bfb",
-                "label": "key_features_4_title",
-                "name": "key_features_4_title",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7daa50bfc",
-                "label": "key_features_1_body",
-                "name": "key_features_1_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "rows": "",
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_69bc7db450bfd",
-                "label": "key_features_2_body",
-                "name": "key_features_2_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "rows": "",
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_69bc7dba50bfe",
-                "label": "key_features_3_body",
-                "name": "key_features_3_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "rows": "",
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_69bc7dc150bff",
-                "label": "key_features_4_body",
-                "name": "key_features_4_body",
-                "aria-label": "",
-                "type": "textarea",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "rows": "",
-                "placeholder": "",
-                "new_lines": ""
-            },
-            {
-                "key": "field_69bc7dca50c00",
-                "label": "",
-                "name": "",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc7dde01afc",
-                "label": "key_features_1_url",
-                "name": "key_features_1_url",
-                "aria-label": "",
-                "type": "url",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "allow_in_bindings": 0,
-                "placeholder": ""
-            },
-            {
-                "key": "field_69bc7de501afd",
-                "label": "key_features_2_url",
-                "name": "key_features_2_url",
-                "aria-label": "",
-                "type": "url",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "allow_in_bindings": 0,
-                "placeholder": ""
-            },
-            {
-                "key": "field_69bc7deb01afe",
-                "label": "key_features_3_url",
-                "name": "key_features_3_url",
-                "aria-label": "",
-                "type": "url",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "allow_in_bindings": 0,
-                "placeholder": ""
-            },
-            {
-                "key": "field_69bc7df759b87",
-                "label": "key_features_4_url",
-                "name": "key_features_4_url",
-                "aria-label": "",
-                "type": "url",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "allow_in_bindings": 0,
-                "placeholder": ""
-            },
-            {
-                "key": "field_69bc881e9c3d0",
-                "label": "key_features_1_url_text",
-                "name": "key_features_1_url_text",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc88229c3d1",
-                "label": "key_features_2_url_text",
-                "name": "key_features_2_url_text",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc88279c3d2",
-                "label": "key_features_3_url_text",
-                "name": "key_features_3_url_text",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_69bc882d9c3d3",
-                "label": "key_features_4_url_text",
-                "name": "key_features_4_url_text",
-                "aria-label": "",
-                "type": "text",
-                "instructions": "",
-                "required": 0,
-                "conditional_logic": 0,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "",
-                "maxlength": "",
-                "allow_in_bindings": 0,
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            }
-        ],
-        "location": [
-            [
-                {
-                    "param": "page_template",
-                    "operator": "==",
-                    "value": "default"
-                }
-            ]
-        ],
-        "menu_order": 0,
-        "position": "normal",
-        "style": "default",
-        "label_placement": "top",
-        "instruction_placement": "label",
-        "hide_on_screen": "",
-        "active": true,
-        "description": "Fields for Social Imprints programmatic SEO landing pages. Import via ACF > Tools > Import.",
-        "show_in_rest": 0,
-        "display_title": ""
-    }
+  {
+    "key": "group_si_landing_pages",
+    "title": "Landing Page Fields",
+    "fields": [
+      {
+        "key": "field_si_hero_headline",
+        "label": "Hero Headline",
+        "name": "hero_headline",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "Main H1 headline. Include primary keyword. E.g. 'Custom Water Bottles for Healthcare Teams'",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Custom [Product] for [Industry]",
+        "maxlength": 70,
+        "default_value": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_hero_subtext",
+        "label": "Hero Subtext",
+        "name": "hero_subtext",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "2-3 sentence description. Should naturally include secondary keywords.",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "maxlength": 200,
+        "rows": 3,
+        "default_value": "",
+        "new_lines": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_si_hero_image",
+        "label": "Hero Image",
+        "name": "hero_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Industry-specific hero image. Recommended: 800x600px. Alt text auto-generated from headline.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      },
+      {
+        "key": "field_si_cta_1_text",
+        "label": "Primary CTA Button Text",
+        "name": "cta_1_text",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "E.g. 'Shop Healthcare Giveaways'",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Shop [Industry] Giveaways",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_cta_1_url",
+        "label": "Primary CTA URL",
+        "name": "cta_1_url",
+        "aria-label": "",
+        "type": "url",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "https://socialimprints.com/shop/...",
+        "default_value": ""
+      },
+      {
+        "key": "field_si_cta_2_text",
+        "label": "Secondary CTA Button Text",
+        "name": "cta_2_text",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "E.g. 'Request a Sample Kit'",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Request a Sample Kit",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_section2_headline",
+        "label": "Section 2 Headline",
+        "name": "section2_headline",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "H2 for second section. E.g. 'More Than Merch. A Smarter Way to Build Trust.'",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "maxlength": 80,
+        "default_value": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_section2_body",
+        "label": "Section 2 Body",
+        "name": "section2_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "150-200 words. Industry-specific pain points and how Social Imprints solves them.",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "rows": 5,
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_si_section3_headline",
+        "label": "Section 3 Headline",
+        "name": "section3_headline",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "H2 for third section. E.g. 'Turn Every Patient Visit into a Brand Moment'",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "maxlength": 80,
+        "default_value": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_section3_body",
+        "label": "Section 3 Body",
+        "name": "section3_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "150-200 words. Expand on use cases specific to this industry/product.",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "rows": 5,
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_si_stat_1_number",
+        "label": "Stat 1 \u2014 Number",
+        "name": "stat_1_number",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "E.g. '10,000+' or '36 Years'",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "33",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "10,000+",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_stat_1_label",
+        "label": "Stat 1 \u2014 Label",
+        "name": "stat_1_label",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "33",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Items Delivered",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_stat_2_number",
+        "label": "Stat 2 \u2014 Number",
+        "name": "stat_2_number",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "33",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "500+",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_stat_2_label",
+        "label": "Stat 2 \u2014 Label",
+        "name": "stat_2_label",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "33",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Happy Clients",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_stat_3_number",
+        "label": "Stat 3 \u2014 Number",
+        "name": "stat_3_number",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "33",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": 36,
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_stat_3_label",
+        "label": "Stat 3 \u2014 Label",
+        "name": "stat_3_label",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "33",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Years in Business",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_testimonial_quote",
+        "label": "Testimonial Quote",
+        "name": "testimonial_quote",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "Real customer quote. Industry-matched if possible. Shown in a blockquote for schema markup.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "rows": 3,
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_si_testimonial_name",
+        "label": "Testimonial \u2014 Customer Name",
+        "name": "testimonial_name",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Jane Smith",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_testimonial_company",
+        "label": "Testimonial \u2014 Company",
+        "name": "testimonial_company",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "UCSF Medical Center",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_cta_band_headline",
+        "label": "CTA Band Headline",
+        "name": "cta_band_headline",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "Middle-of-page CTA section headline. E.g. 'Get the perfect items for your next healthcare event'",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "maxlength": 80,
+        "default_value": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_products_headline",
+        "label": "Products Section Headline",
+        "name": "products_headline",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "E.g. 'Most Popular Products for Healthcare Teams'",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "placeholder": "Our Most Popular [Industry] Products",
+        "default_value": "",
+        "maxlength": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_faq_1_question",
+        "label": "FAQ 1 \u2014 Question",
+        "name": "faq_1_question",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "Target a common search query. E.g. 'What are the best promotional products for healthcare?'",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_faq_1_answer",
+        "label": "FAQ 1 \u2014 Answer",
+        "name": "faq_1_answer",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "40-60 word answer. This will be used in FAQ schema markup for Google rich results.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "rows": 3,
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_si_faq_2_question",
+        "label": "FAQ 2 \u2014 Question",
+        "name": "faq_2_question",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_faq_2_answer",
+        "label": "FAQ 2 \u2014 Answer",
+        "name": "faq_2_answer",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "rows": 3,
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_si_faq_3_question",
+        "label": "FAQ 3 \u2014 Question",
+        "name": "faq_3_question",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7d431332a",
+        "label": "FAQ 4 - Question",
+        "name": "faq_4_question",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 1,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_faq_3_answer",
+        "label": "FAQ 3 \u2014 Answer",
+        "name": "faq_3_answer",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "rows": 3,
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_69bc7d551332b",
+        "label": "FAQ 4 \u2014 Answer",
+        "name": "faq_4_answer",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 1,
+        "rows": 3,
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_69bc7d621332c",
+        "label": "FAQ 5 \u2014 Answer",
+        "name": "faq_5_answer",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 1,
+        "rows": 3,
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_69bc7d721332d",
+        "label": "FAQ 5 \u2014 Question",
+        "name": "faq_5_question",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 1,
+        "rows": 3,
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_si_meta_title",
+        "label": "SEO \u2014 Meta Title",
+        "name": "meta_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "Page title for Google. 50-60 chars. E.g. 'Custom Healthcare Promotional Products | Social Imprints'",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "maxlength": 60,
+        "default_value": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_meta_description",
+        "label": "SEO \u2014 Meta Description",
+        "name": "meta_description",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "Google snippet. 140-155 chars. Include primary keyword + a clear value prop.",
+        "required": 1,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "100",
+          "class": "",
+          "id": ""
+        },
+        "maxlength": 155,
+        "rows": 3,
+        "default_value": "",
+        "new_lines": "",
+        "placeholder": ""
+      },
+      {
+        "key": "field_si_industry_name",
+        "label": "Industry Name",
+        "name": "industry_name",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "Used internally for CSV tracking. E.g. 'Healthcare', 'Education', 'Tech'",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_product_focus",
+        "label": "Product Focus",
+        "name": "product_focus",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "Primary product category for this page. E.g. 'Drinkware', 'Apparel', 'Tech Accessories'",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7cf649cd4",
+        "label": "automation_1_title",
+        "name": "automation_1_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7d0849cd5",
+        "label": "automation_2_title",
+        "name": "automation_2_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7d1049cd6",
+        "label": "automation_3_title",
+        "name": "automation_3_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7d1549cd7",
+        "label": "automation_1_body",
+        "name": "automation_1_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "rows": "",
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_69bc7d2049cd8",
+        "label": "automation_2_body",
+        "name": "automation_2_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": false,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": "",
+        "rows": ""
+      },
+      {
+        "key": "field_69bc7d2749cd9",
+        "label": "automation_3_body",
+        "name": "automation_3_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": false,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "new_lines": "",
+        "maxlength": "",
+        "placeholder": "",
+        "rows": ""
+      },
+      {
+        "key": "field_69bc7d8350bf8",
+        "label": "key_features_1_title",
+        "name": "key_features_1_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7d8c50bf9",
+        "label": "key_features_2_title",
+        "name": "key_features_2_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7d9850bfa",
+        "label": "key_features_3_title",
+        "name": "key_features_3_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7da550bfb",
+        "label": "key_features_4_title",
+        "name": "key_features_4_title",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7daa50bfc",
+        "label": "key_features_1_body",
+        "name": "key_features_1_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "rows": "",
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_69bc7db450bfd",
+        "label": "key_features_2_body",
+        "name": "key_features_2_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "rows": "",
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_69bc7dba50bfe",
+        "label": "key_features_3_body",
+        "name": "key_features_3_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "rows": "",
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_69bc7dc150bff",
+        "label": "key_features_4_body",
+        "name": "key_features_4_body",
+        "aria-label": "",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "rows": "",
+        "placeholder": "",
+        "new_lines": ""
+      },
+      {
+        "key": "field_69bc7dca50c00",
+        "label": "",
+        "name": "",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc7dde01afc",
+        "label": "key_features_1_url",
+        "name": "key_features_1_url",
+        "aria-label": "",
+        "type": "url",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "allow_in_bindings": 0,
+        "placeholder": ""
+      },
+      {
+        "key": "field_69bc7de501afd",
+        "label": "key_features_2_url",
+        "name": "key_features_2_url",
+        "aria-label": "",
+        "type": "url",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "allow_in_bindings": 0,
+        "placeholder": ""
+      },
+      {
+        "key": "field_69bc7deb01afe",
+        "label": "key_features_3_url",
+        "name": "key_features_3_url",
+        "aria-label": "",
+        "type": "url",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "allow_in_bindings": 0,
+        "placeholder": ""
+      },
+      {
+        "key": "field_69bc7df759b87",
+        "label": "key_features_4_url",
+        "name": "key_features_4_url",
+        "aria-label": "",
+        "type": "url",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "allow_in_bindings": 0,
+        "placeholder": ""
+      },
+      {
+        "key": "field_69bc881e9c3d0",
+        "label": "key_features_1_url_text",
+        "name": "key_features_1_url_text",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc88229c3d1",
+        "label": "key_features_2_url_text",
+        "name": "key_features_2_url_text",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc88279c3d2",
+        "label": "key_features_3_url_text",
+        "name": "key_features_3_url_text",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_69bc882d9c3d3",
+        "label": "key_features_4_url_text",
+        "name": "key_features_4_url_text",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": ""
+      },
+      {
+        "key": "field_si_key_features_1_image",
+        "label": "Key Feature 1 Image",
+        "name": "key_features_1_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Image for feature card 1. Recommended: 600x400px.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      },
+      {
+        "key": "field_si_key_features_2_image",
+        "label": "Key Feature 2 Image",
+        "name": "key_features_2_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Image for feature card 2 (social mission). Recommended: 600x400px.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      },
+      {
+        "key": "field_si_key_features_3_image",
+        "label": "Key Feature 3 Image",
+        "name": "key_features_3_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Image for feature card 3. Recommended: 600x400px.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      },
+      {
+        "key": "field_si_key_features_4_image",
+        "label": "Key Feature 4 Image",
+        "name": "key_features_4_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Image for feature card 4. Recommended: 600x400px.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      },
+      {
+        "key": "field_si_automation_1_image",
+        "label": "Automation Card 1 Image",
+        "name": "automation_1_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Illustration for automation step 1. Recommended: 400x300px.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      },
+      {
+        "key": "field_si_automation_2_image",
+        "label": "Automation Card 2 Image",
+        "name": "automation_2_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Illustration for automation step 2. Recommended: 400x300px.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      },
+      {
+        "key": "field_si_automation_3_image",
+        "label": "Automation Card 3 Image",
+        "name": "automation_3_image",
+        "aria-label": "",
+        "type": "image",
+        "instructions": "Illustration for automation step 3. Recommended: 400x300px.",
+        "required": 0,
+        "conditional_logic": false,
+        "wrapper": {
+          "width": "50",
+          "class": "",
+          "id": ""
+        },
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min_width": 0,
+        "min_height": 0,
+        "min_size": 0,
+        "max_width": 0,
+        "max_height": 0,
+        "max_size": 0,
+        "mime_types": ""
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "page_parent",
+          "operator": "==",
+          "value": "15835"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for Social Imprints programmatic SEO landing pages. Import via ACF > Tools > Import.",
+    "show_in_rest": 1,
+    "display_title": ""
+  }
 ]
